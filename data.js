@@ -379,6 +379,18 @@ window.PORTFOLIO = {
           "platform": "B站",
           "url": "https://www.bilibili.com/video/BV1MXqAYREEo/"
         }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": "约 94.8万"
+            }
+          ],
+          "snapshot": []
+        }
       ]
     },
     {
@@ -397,6 +409,18 @@ window.PORTFOLIO = {
         {
           "platform": "B站",
           "url": "https://www.bilibili.com/video/BV13UqAYtENj/"
+        }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": "约 75.3万"
+            }
+          ],
+          "snapshot": []
         }
       ]
     },
@@ -417,6 +441,39 @@ window.PORTFOLIO = {
           "platform": "B站",
           "url": "https://www.bilibili.com/video/BV1yzzqYJEEe/"
         }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": "约 69.0万"
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "播放量",
+              "value": "约 79.4万"
+            },
+            {
+              "label": "点赞",
+              "value": "约 2.3万"
+            },
+            {
+              "label": "收藏",
+              "value": 4309
+            },
+            {
+              "label": "投币",
+              "value": 223
+            },
+            {
+              "label": "弹幕",
+              "value": 3553
+            }
+          ]
+        }
       ]
     },
     {
@@ -435,6 +492,18 @@ window.PORTFOLIO = {
         {
           "platform": "B站",
           "url": "https://www.bilibili.com/video/BV1eazFYbEvU/"
+        }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": "约 61.6万"
+            }
+          ],
+          "snapshot": []
         }
       ]
     },
@@ -455,6 +524,39 @@ window.PORTFOLIO = {
           "platform": "B站",
           "url": "https://www.bilibili.com/video/BV1sf6gYyE67/"
         }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": "约 59.1万"
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "播放量",
+              "value": "约 89.1万"
+            },
+            {
+              "label": "点赞",
+              "value": "约 2.9万"
+            },
+            {
+              "label": "收藏",
+              "value": 4410
+            },
+            {
+              "label": "投币",
+              "value": 300
+            },
+            {
+              "label": "弹幕",
+              "value": 491
+            }
+          ]
+        }
       ]
     },
     {
@@ -473,6 +575,39 @@ window.PORTFOLIO = {
         {
           "platform": "B站",
           "url": "https://www.bilibili.com/video/BV1RCkmYTEwg/"
+        }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": "约 41.9万"
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "播放量",
+              "value": "约 55.4万"
+            },
+            {
+              "label": "点赞",
+              "value": "约 1.4万"
+            },
+            {
+              "label": "收藏",
+              "value": 2410
+            },
+            {
+              "label": "投币",
+              "value": 130
+            },
+            {
+              "label": "弹幕",
+              "value": 691
+            }
+          ]
         }
       ]
     },
@@ -493,6 +628,18 @@ window.PORTFOLIO = {
           "platform": "B站",
           "url": "https://www.bilibili.com/video/BV1426KYMEDa/"
         }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": "约 38.6万"
+            }
+          ],
+          "snapshot": []
+        }
       ]
     },
     {
@@ -511,6 +658,18 @@ window.PORTFOLIO = {
         {
           "platform": "B站",
           "url": "https://www.bilibili.com/video/BV1HWqAYyE9b/"
+        }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": "约 38.3万"
+            }
+          ],
+          "snapshot": []
         }
       ]
     },
@@ -531,6 +690,39 @@ window.PORTFOLIO = {
           "platform": "B站",
           "url": "https://www.bilibili.com/video/BV1ZEqKYyE3h/"
         }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": "约 31.5万"
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "播放量",
+              "value": "约 33.9万"
+            },
+            {
+              "label": "点赞",
+              "value": "约 1万"
+            },
+            {
+              "label": "收藏",
+              "value": 1818
+            },
+            {
+              "label": "投币",
+              "value": 73
+            },
+            {
+              "label": "弹幕",
+              "value": 61
+            }
+          ]
+        }
       ]
     },
     {
@@ -549,6 +741,18 @@ window.PORTFOLIO = {
         {
           "platform": "B站",
           "url": "https://www.bilibili.com/video/BV1SbBMYzEgS/"
+        }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": "约 31.3万"
+            }
+          ],
+          "snapshot": []
         }
       ]
     },
@@ -572,6 +776,82 @@ window.PORTFOLIO = {
         {
           "platform": "抖音",
           "url": "https://www.douyin.com/video/7519063297535135016"
+        }
+      ],
+      "performance": [
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 332835
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 16247
+            },
+            {
+              "label": "点赞",
+              "value": 12899
+            },
+            {
+              "label": "评论",
+              "value": 1836
+            },
+            {
+              "label": "收藏",
+              "value": 1512
+            },
+            {
+              "label": "分享",
+              "value": 438
+            },
+            {
+              "label": "弹幕",
+              "value": 0
+            },
+            {
+              "label": "涨粉",
+              "value": 311
+            },
+            {
+              "label": "人均观看时长",
+              "value": 26,
+              "unit": "秒"
+            }
+          ],
+          "snapshot": []
+        },
+        {
+          "platform": "抖音",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 2071
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 42
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "点赞",
+              "value": 45
+            },
+            {
+              "label": "评论",
+              "value": 3
+            },
+            {
+              "label": "收藏",
+              "value": 7
+            },
+            {
+              "label": "分享",
+              "value": 9
+            }
+          ]
         }
       ]
     },
@@ -600,6 +880,95 @@ window.PORTFOLIO = {
           "platform": "小红书",
           "url": "https://www.xiaohongshu.com/discovery/item/67332e2d0000000019015252"
         }
+      ],
+      "performance": [
+        {
+          "platform": "抖音",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 279000
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 3238
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 2889
+            },
+            {
+              "label": "评论",
+              "value": 349
+            }
+          ],
+          "snapshot": []
+        },
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 38000
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 1655
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 1621
+            },
+            {
+              "label": "评论",
+              "value": 34
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "播放量",
+              "value": "约6.4万"
+            },
+            {
+              "label": "点赞",
+              "value": 2299
+            },
+            {
+              "label": "收藏",
+              "value": 69
+            },
+            {
+              "label": "分享",
+              "value": 38
+            },
+            {
+              "label": "投币",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 1906
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 82
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 81
+            },
+            {
+              "label": "评论",
+              "value": 1
+            }
+          ],
+          "snapshot": []
+        }
       ]
     },
     {
@@ -622,6 +991,90 @@ window.PORTFOLIO = {
         {
           "platform": "抖音",
           "url": "https://www.douyin.com/video/7516871017719057723"
+        }
+      ],
+      "performance": [
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 215969
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 11098
+            },
+            {
+              "label": "点赞",
+              "value": 6263
+            },
+            {
+              "label": "评论",
+              "value": 4012
+            },
+            {
+              "label": "收藏",
+              "value": 823
+            },
+            {
+              "label": "分享",
+              "value": 197
+            },
+            {
+              "label": "弹幕",
+              "value": 0
+            },
+            {
+              "label": "涨粉",
+              "value": 165
+            },
+            {
+              "label": "人均观看时长",
+              "value": 18,
+              "unit": "秒"
+            }
+          ],
+          "snapshot": []
+        },
+        {
+          "platform": "抖音",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 1517
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 14
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 13
+            },
+            {
+              "label": "评论",
+              "value": 1
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "点赞",
+              "value": 31
+            },
+            {
+              "label": "评论",
+              "value": 12
+            },
+            {
+              "label": "收藏",
+              "value": 11
+            },
+            {
+              "label": "分享",
+              "value": 4
+            }
+          ]
         }
       ]
     },
@@ -646,6 +1099,86 @@ window.PORTFOLIO = {
           "platform": "抖音",
           "url": "https://www.douyin.com/video/7515379417816894735"
         }
+      ],
+      "performance": [
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 204634
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 22933
+            },
+            {
+              "label": "点赞",
+              "value": 19789
+            },
+            {
+              "label": "评论",
+              "value": 925
+            },
+            {
+              "label": "收藏",
+              "value": 2219
+            },
+            {
+              "label": "分享",
+              "value": 319
+            },
+            {
+              "label": "弹幕",
+              "value": 0
+            },
+            {
+              "label": "涨粉",
+              "value": 632
+            },
+            {
+              "label": "人均观看时长",
+              "value": 11,
+              "unit": "秒"
+            }
+          ],
+          "snapshot": []
+        },
+        {
+          "platform": "抖音",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 263
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 11
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 10
+            },
+            {
+              "label": "评论",
+              "value": 1
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "点赞",
+              "value": 8
+            },
+            {
+              "label": "评论",
+              "value": 1
+            },
+            {
+              "label": "收藏",
+              "value": 3
+            }
+          ]
+        }
       ]
     },
     {
@@ -669,6 +1202,82 @@ window.PORTFOLIO = {
           "platform": "抖音",
           "url": "https://www.douyin.com/video/7513878144533712166"
         }
+      ],
+      "performance": [
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 174999
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 18866
+            },
+            {
+              "label": "点赞",
+              "value": 14732
+            },
+            {
+              "label": "评论",
+              "value": 1680
+            },
+            {
+              "label": "收藏",
+              "value": 2454
+            },
+            {
+              "label": "分享",
+              "value": 301
+            },
+            {
+              "label": "弹幕",
+              "value": 0
+            },
+            {
+              "label": "涨粉",
+              "value": 509
+            },
+            {
+              "label": "人均观看时长",
+              "value": 27,
+              "unit": "秒"
+            }
+          ],
+          "snapshot": []
+        },
+        {
+          "platform": "抖音",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 197
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 8
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "点赞",
+              "value": 28
+            },
+            {
+              "label": "评论",
+              "value": 3
+            },
+            {
+              "label": "收藏",
+              "value": 15
+            },
+            {
+              "label": "分享",
+              "value": 1
+            }
+          ]
+        }
       ]
     },
     {
@@ -691,6 +1300,90 @@ window.PORTFOLIO = {
         {
           "platform": "抖音",
           "url": "https://www.douyin.com/video/7524289529679744265"
+        }
+      ],
+      "performance": [
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 139006
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 15877
+            },
+            {
+              "label": "点赞",
+              "value": 10319
+            },
+            {
+              "label": "评论",
+              "value": 696
+            },
+            {
+              "label": "收藏",
+              "value": 4862
+            },
+            {
+              "label": "分享",
+              "value": 310
+            },
+            {
+              "label": "弹幕",
+              "value": 0
+            },
+            {
+              "label": "涨粉",
+              "value": 323
+            },
+            {
+              "label": "人均观看时长",
+              "value": 23,
+              "unit": "秒"
+            }
+          ],
+          "snapshot": []
+        },
+        {
+          "platform": "抖音",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 17000
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 900
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 837
+            },
+            {
+              "label": "评论",
+              "value": 63
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "点赞",
+              "value": 5368
+            },
+            {
+              "label": "评论",
+              "value": 751
+            },
+            {
+              "label": "收藏",
+              "value": 2588
+            },
+            {
+              "label": "分享",
+              "value": 232
+            }
+          ]
         }
       ]
     },
@@ -719,6 +1412,112 @@ window.PORTFOLIO = {
           "platform": "抖音",
           "url": "https://v.douyin.com/Ceiy3rhu/"
         }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 94000
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 1397
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 1335
+            },
+            {
+              "label": "评论",
+              "value": 62
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "播放量",
+              "value": "约12.9万"
+            },
+            {
+              "label": "点赞",
+              "value": 1415
+            },
+            {
+              "label": "收藏",
+              "value": 103
+            },
+            {
+              "label": "分享",
+              "value": 35
+            },
+            {
+              "label": "投币",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 28742
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 988
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 971
+            },
+            {
+              "label": "评论",
+              "value": 17
+            }
+          ],
+          "snapshot": []
+        },
+        {
+          "platform": "抖音",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 9999
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 76
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 72
+            },
+            {
+              "label": "评论",
+              "value": 4
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "点赞",
+              "value": 75
+            },
+            {
+              "label": "评论",
+              "value": 4
+            },
+            {
+              "label": "收藏",
+              "value": 7
+            },
+            {
+              "label": "分享",
+              "value": 14
+            }
+          ]
+        }
       ]
     },
     {
@@ -745,6 +1544,64 @@ window.PORTFOLIO = {
           "platform": "小红书",
           "url": "https://www.xiaohongshu.com/discovery/item/67e28866000000000e0051d4"
         }
+      ],
+      "performance": [
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 124128
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 22616
+            },
+            {
+              "label": "点赞",
+              "value": 20302
+            },
+            {
+              "label": "评论",
+              "value": 773
+            },
+            {
+              "label": "收藏",
+              "value": 1541
+            },
+            {
+              "label": "分享",
+              "value": 399
+            },
+            {
+              "label": "弹幕",
+              "value": 0
+            },
+            {
+              "label": "涨粉",
+              "value": 92
+            },
+            {
+              "label": "人均观看时长",
+              "value": 19,
+              "unit": "秒"
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "点赞",
+              "value": "约 2万"
+            },
+            {
+              "label": "评论",
+              "value": 619
+            },
+            {
+              "label": "收藏",
+              "value": 1537
+            }
+          ]
+        }
       ]
     },
     {
@@ -768,6 +1625,74 @@ window.PORTFOLIO = {
         {
           "platform": "小红书",
           "url": "https://www.xiaohongshu.com/discovery/item/67c82511000000000e00561f"
+        }
+      ],
+      "performance": [
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 114420
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 22299
+            },
+            {
+              "label": "点赞",
+              "value": 16540
+            },
+            {
+              "label": "评论",
+              "value": 1101
+            },
+            {
+              "label": "收藏",
+              "value": 4658
+            },
+            {
+              "label": "分享",
+              "value": 573
+            },
+            {
+              "label": "弹幕",
+              "value": 0
+            },
+            {
+              "label": "涨粉",
+              "value": 110
+            },
+            {
+              "label": "人均观看时长",
+              "value": 34,
+              "unit": "秒"
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "点赞",
+              "value": "约 1.7万"
+            },
+            {
+              "label": "评论",
+              "value": 1013
+            },
+            {
+              "label": "收藏",
+              "value": 4844
+            }
+          ]
+        },
+        {
+          "platform": "抖音",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 78
+            }
+          ],
+          "snapshot": []
         }
       ]
     },
@@ -795,6 +1720,78 @@ window.PORTFOLIO = {
           "platform": "小红书",
           "url": "https://www.xiaohongshu.com/discovery/item/67baeb27000000002902993f"
         }
+      ],
+      "performance": [
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 112077
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 12033
+            },
+            {
+              "label": "点赞",
+              "value": 11386
+            },
+            {
+              "label": "评论",
+              "value": 70
+            },
+            {
+              "label": "收藏",
+              "value": 577
+            },
+            {
+              "label": "分享",
+              "value": 67
+            },
+            {
+              "label": "弹幕",
+              "value": 0
+            },
+            {
+              "label": "涨粉",
+              "value": 25
+            },
+            {
+              "label": "人均观看时长",
+              "value": 18,
+              "unit": "秒"
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "点赞",
+              "value": "约 1.2万"
+            },
+            {
+              "label": "评论",
+              "value": 63
+            },
+            {
+              "label": "收藏",
+              "value": 596
+            }
+          ]
+        },
+        {
+          "platform": "抖音",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 14
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 1
+            }
+          ],
+          "snapshot": []
+        }
       ]
     },
     {
@@ -817,6 +1814,90 @@ window.PORTFOLIO = {
         {
           "platform": "抖音",
           "url": "https://www.douyin.com/video/7508706882287127846"
+        }
+      ],
+      "performance": [
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 102278
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 12540
+            },
+            {
+              "label": "点赞",
+              "value": 9465
+            },
+            {
+              "label": "评论",
+              "value": 1610
+            },
+            {
+              "label": "收藏",
+              "value": 1465
+            },
+            {
+              "label": "分享",
+              "value": 275
+            },
+            {
+              "label": "弹幕",
+              "value": 0
+            },
+            {
+              "label": "涨粉",
+              "value": 370
+            },
+            {
+              "label": "人均观看时长",
+              "value": 15,
+              "unit": "秒"
+            }
+          ],
+          "snapshot": []
+        },
+        {
+          "platform": "抖音",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 269
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 5
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 3
+            },
+            {
+              "label": "评论",
+              "value": 2
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "点赞",
+              "value": 4
+            },
+            {
+              "label": "评论",
+              "value": 3
+            },
+            {
+              "label": "收藏",
+              "value": 3
+            },
+            {
+              "label": "分享",
+              "value": 3
+            }
+          ]
         }
       ]
     },
@@ -846,6 +1927,86 @@ window.PORTFOLIO = {
           "platform": "抖音",
           "url": "https://www.douyin.com/note/7461811065005903162"
         }
+      ],
+      "performance": [
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 96186
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 12006
+            },
+            {
+              "label": "点赞",
+              "value": 9692
+            },
+            {
+              "label": "评论",
+              "value": 706
+            },
+            {
+              "label": "收藏",
+              "value": 1608
+            },
+            {
+              "label": "分享",
+              "value": 706
+            },
+            {
+              "label": "弹幕",
+              "value": 0
+            },
+            {
+              "label": "涨粉",
+              "value": 45
+            },
+            {
+              "label": "人均观看时长",
+              "value": 20,
+              "unit": "秒"
+            }
+          ],
+          "snapshot": []
+        },
+        {
+          "platform": "抖音",
+          "history": [
+            {
+              "label": "播放 / 浏览量",
+              "value": 459
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 4
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 3
+            },
+            {
+              "label": "评论",
+              "value": 1
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "点赞",
+              "value": 10
+            },
+            {
+              "label": "评论",
+              "value": 3
+            },
+            {
+              "label": "收藏",
+              "value": 2
+            }
+          ]
+        }
       ]
     },
     {
@@ -873,6 +2034,100 @@ window.PORTFOLIO = {
           "platform": "B站",
           "url": "https://www.bilibili.com/video/BV1jP1PYdEYg/"
         }
+      ],
+      "performance": [
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 33885
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 324
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 316
+            },
+            {
+              "label": "评论",
+              "value": 8
+            }
+          ],
+          "snapshot": []
+        },
+        {
+          "platform": "抖音",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 1442
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 11
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 9
+            },
+            {
+              "label": "评论",
+              "value": 2
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "点赞",
+              "value": 6
+            },
+            {
+              "label": "评论",
+              "value": 3
+            },
+            {
+              "label": "收藏",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 7
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 0
+            },
+            {
+              "label": "点赞与收藏合计",
+              "value": 0
+            },
+            {
+              "label": "评论",
+              "value": 0
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "播放量",
+              "value": 16
+            },
+            {
+              "label": "点赞",
+              "value": 2
+            },
+            {
+              "label": "收藏",
+              "value": 1
+            }
+          ]
+        }
       ]
     },
     {
@@ -896,6 +2151,60 @@ window.PORTFOLIO = {
           "platform": "小红书",
           "url": "https://xhslink.com/mdY6ER"
         }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 1016700
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 7305
+            },
+            {
+              "label": "点赞",
+              "value": 6349
+            },
+            {
+              "label": "评论",
+              "value": 328
+            },
+            {
+              "label": "收藏",
+              "value": 628
+            }
+          ],
+          "snapshot": []
+        },
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 161268
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 4099
+            },
+            {
+              "label": "点赞",
+              "value": 2662
+            },
+            {
+              "label": "评论",
+              "value": 104
+            },
+            {
+              "label": "收藏",
+              "value": 1333
+            }
+          ],
+          "snapshot": []
+        }
       ]
     },
     {
@@ -914,6 +2223,34 @@ window.PORTFOLIO = {
         {
           "platform": "B站",
           "url": "https://www.bilibili.com/video/BV1okbkeLEgr/"
+        }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 438000
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 11329
+            },
+            {
+              "label": "点赞",
+              "value": 10000
+            },
+            {
+              "label": "评论",
+              "value": 781
+            },
+            {
+              "label": "收藏",
+              "value": 548
+            }
+          ],
+          "snapshot": []
         }
       ]
     },
@@ -934,6 +2271,34 @@ window.PORTFOLIO = {
           "platform": "小红书",
           "url": "https://www.xiaohongshu.com/explore/668f81d30000000025017242"
         }
+      ],
+      "performance": [
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 120261
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 2939
+            },
+            {
+              "label": "点赞",
+              "value": 1856
+            },
+            {
+              "label": "评论",
+              "value": 70
+            },
+            {
+              "label": "收藏",
+              "value": 1013
+            }
+          ],
+          "snapshot": []
+        }
       ]
     },
     {
@@ -952,6 +2317,34 @@ window.PORTFOLIO = {
         {
           "platform": "B站",
           "url": "https://www.bilibili.com/video/BV1WsiMeLEXg/"
+        }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 95000
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 417
+            },
+            {
+              "label": "点赞",
+              "value": 362
+            },
+            {
+              "label": "评论",
+              "value": 27
+            },
+            {
+              "label": "收藏",
+              "value": 28
+            }
+          ],
+          "snapshot": []
         }
       ]
     },
@@ -972,6 +2365,34 @@ window.PORTFOLIO = {
           "platform": "B站",
           "url": "https://www.bilibili.com/video/BV1bo8qesEzt/"
         }
+      ],
+      "performance": [
+        {
+          "platform": "B站",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 94000
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 2254
+            },
+            {
+              "label": "点赞",
+              "value": 2002
+            },
+            {
+              "label": "评论",
+              "value": 139
+            },
+            {
+              "label": "收藏",
+              "value": 113
+            }
+          ],
+          "snapshot": []
+        }
       ]
     },
     {
@@ -990,6 +2411,34 @@ window.PORTFOLIO = {
         {
           "platform": "小红书",
           "url": "https://www.xiaohongshu.com/explore/66a76812000000002701c74d"
+        }
+      ],
+      "performance": [
+        {
+          "platform": "小红书",
+          "history": [
+            {
+              "label": "播放量",
+              "value": 68529
+            },
+            {
+              "label": "互动（赞评藏）",
+              "value": 10204
+            },
+            {
+              "label": "点赞",
+              "value": 6387
+            },
+            {
+              "label": "评论",
+              "value": 154
+            },
+            {
+              "label": "收藏",
+              "value": 3663
+            }
+          ],
+          "snapshot": []
         }
       ]
     },

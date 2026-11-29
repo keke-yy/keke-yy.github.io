@@ -10,7 +10,7 @@
   const aliases={hailuo:'ai-templates',bibi:'xingye-app',xingye:'xingye-app','hailuo-matrix':'hailuo-app'};
   const metricLabel=w=>({uses:'模板使用次数',views:'历史播放量',views_browses:'历史播放／浏览量',downloads:'平台下载次数'}[w.metric]);
   const metricValue=w=>(w.approximate?'约 ':'')+num(w.value);
-  let archiveFilter='all',mediaFilter='all',query='',galleryIndex=0,skillVideoIndex=0,selectedWork=null,lastTrigger=null;
+  let archiveFilter='all',query='',galleryIndex=0,skillVideoIndex=0,selectedWork=null,lastTrigger=null;
   function workCard(w) {
     const skill=w.project==='skill';
     const kind=skill?'Skill 演示':{video:'视频作品',images:'图文作品',missing:'作品数据'}[w.type];
@@ -49,12 +49,12 @@
     root.innerHTML='<section class="wrap page-head"><p class="eyebrow">FOUR CREATIVE DIRECTIONS</p><h1 class="page-title">从创意到内容，<br>四个方向的实践。</h1><p class="lead">AI模板、Skill、星野APP与海螺APP。打开一个方向，了解内容、作品与成果。</p></section><section class="wrap" style="padding-bottom:100px">'+projectRows()+'</section>';
   }
   function archive(id) {
-    archiveFilter=project(id)?id:'all';query='';mediaFilter='all';
-    root.innerHTML='<section class="wrap page-head"><p class="eyebrow">THE WORK ARCHIVE</p><h1 class="page-title">内容的不同切面。</h1><p class="lead">'+all.length+' 件作品，关于创意、表达与传播。</p></section><section class="wrap archive-body"><div class="archive-toolbar">'+filters(archiveFilter,'archive')+'<label class="search"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 6 6"/></svg><input id="work-search" type="search" placeholder="搜索作品名称" aria-label="搜索作品名称"></label></div><div class="archive-controls"><span id="results-count" role="status" aria-live="polite"></span><label><span class="subdued">形式 </span><select id="media-filter" aria-label="作品形式"><option value="all">全部形式</option><option value="video">视频作品</option><option value="images">图文作品</option><option value="missing">作品数据</option></select></label></div><div id="archive-grid" class="work-grid"></div></section>';
+    archiveFilter=project(id)?id:'all';query='';
+    root.innerHTML='<section class="wrap page-head"><p class="eyebrow">THE WORK ARCHIVE</p><h1 class="page-title">内容的不同切面。</h1><p class="lead">'+all.length+' 件作品，关于创意、表达与传播。</p></section><section class="wrap archive-body"><div class="archive-toolbar">'+filters(archiveFilter,'archive')+'<label class="search"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 6 6"/></svg><input id="work-search" type="search" placeholder="搜索作品名称" aria-label="搜索作品名称"></label></div><div class="archive-controls"><span id="results-count" role="status" aria-live="polite"></span></div><div id="archive-grid" class="work-grid"></div></section>';
     renderArchive();
   }
   function renderArchive() {
-    const results=all.filter(w=>(archiveFilter==='all'||w.project===archiveFilter)&&(mediaFilter==='all'||w.type===mediaFilter)&&(!query||(w.title+' '+project(w.project).name).toLowerCase().includes(query)));
+    const results=all.filter(w=>(archiveFilter==='all'||w.project===archiveFilter)&&(!query||(w.title+' '+project(w.project).name).toLowerCase().includes(query)));
     const pending=archiveFilter==='skill'&&!all.some(w=>w.project==='skill');
     document.querySelector('#results-count').textContent=pending?'Skill · 内容待更新':results.length+' 件作品';
     document.querySelector('#archive-grid').innerHTML=results.length?results.map(workCard).join(''):pending?skillEmpty():'<p class="empty-results">没有找到相关作品，试试其他关键词或筛选条件。</p>';
@@ -105,6 +105,13 @@
     if(selectedWork?.project!=='skill'||!Number.isInteger(index)||!selectedWork.videos[index])return;
     const panel=content.querySelector('.skill-dialog-media');panel.querySelector('video')?.pause();skillVideoIndex=index;panel.innerHTML=skillMedia(selectedWork,index);panel.querySelector('[data-skill-video="'+index+'"]').focus();
   }
+  function metricGrid(items) {
+    return '<dl class="work-metric-grid">'+items.map(item=>'<div><dt>'+esc(item.label)+'</dt><dd>'+esc(typeof item.value==='number'?num(item.value):item.value)+(item.unit?'<small>'+esc(item.unit)+'</small>':'')+'</dd></div>').join('')+'</dl>';
+  }
+  function workPerformance(w) {
+    if(!w.performance?.length)return '';
+    return '<section class="work-performance" aria-label="作品数据">'+w.performance.map(p=>'<section class="platform-performance"><div class="performance-heading"><h3>'+esc(p.platform)+'</h3><span>历史统计</span></div>'+metricGrid(p.history)+(p.snapshot?.length?'<details class="performance-snapshot"'+(p.history.length===1?' open':'')+'><summary>平台快照</summary>'+metricGrid(p.snapshot)+'</details>':'')+'</section>').join('')+'</section>';
+  }
   function showWork(id,trigger) {
     const w=lookup(id);if(!w)return;if(w.project==='skill'){showSkillWork(w,trigger);return;}selectedWork=w;galleryIndex=0;lastTrigger=trigger;
     let media;
@@ -112,7 +119,7 @@
     else if(w.type==='images'&&w.images.length)media='<img class="gallery-main" src="'+esc(w.images[0])+'" alt="'+esc(w.title)+'，第 1 张"><div class="gallery-controls"><button data-gallery="-1" aria-label="上一张" disabled>‹</button><span id="gallery-page">1 / '+w.images.length+'</span><button data-gallery="1" aria-label="下一张" '+(w.images.length<2?'disabled':'')+'>›</button></div>';
     else media='<div class="data-only"><p>'+metricLabel(w)+'</p><strong>'+metricValue(w)+'</strong></div>';
     const links=(w.posts||[]).filter(p=>publicUrl(p.url));
-    content.innerHTML='<div class="dialog-layout"><div class="dialog-media">'+media+'</div><div class="dialog-info"><p class="eyebrow">'+esc(project(w.project).name)+' · '+(w.type==='images'?'图文作品':w.type==='video'?'视频作品':'作品数据')+'</p><h2 id="dialog-title">'+esc(w.title)+'</h2><p class="dialog-stat">'+metricValue(w)+'<small>'+metricLabel(w)+'</small></p>'+(w.date?'<dl class="work-facts"><div><dt>发布日期</dt><dd><time datetime="'+esc(w.date)+'">'+esc(w.date)+'</time></dd></div></dl>':'')+(links.length?'<div class="post-links">'+links.map(p=>'<a href="'+esc(publicUrl(p.url))+'" target="_blank" rel="noopener noreferrer">'+esc(p.platform)+'原帖</a>').join('')+'</div>':'')+'<a class="dialog-project" href="#project/'+w.project+'">查看'+esc(project(w.project).name)+'</a></div></div>';
+    content.innerHTML='<div class="dialog-layout'+(w.performance?.length?' performance-dialog':'')+'"><div class="dialog-media">'+media+'</div><div class="dialog-info"><p class="eyebrow">'+esc(project(w.project).name)+' · '+(w.type==='images'?'图文作品':w.type==='video'?'视频作品':'作品数据')+'</p><h2 id="dialog-title">'+esc(w.title)+'</h2><p class="dialog-stat">'+metricValue(w)+'<small>'+metricLabel(w)+'</small></p>'+(w.date?'<dl class="work-facts"><div><dt>发布日期</dt><dd><time datetime="'+esc(w.date)+'">'+esc(w.date)+'</time></dd></div></dl>':'')+workPerformance(w)+(links.length?'<div class="post-links">'+links.map(p=>'<a href="'+esc(publicUrl(p.url))+'" target="_blank" rel="noopener noreferrer">'+esc(p.platform)+'原帖</a>').join('')+'</div>':'')+'<a class="dialog-project" href="#project/'+w.project+'">查看'+esc(project(w.project).name)+'</a></div></div>';
     document.body.style.overflow='hidden';dialog.showModal();document.querySelector('.dialog-close').focus();
   }
   function changeImage(delta){
@@ -129,7 +136,6 @@
     if(e.target.closest('.dialog-close')||e.target.closest('.dialog-project'))dialog.close();
   });
   root.addEventListener('input',e=>{if(e.target.id==='work-search'){query=e.target.value.trim().toLowerCase();renderArchive();}});
-  root.addEventListener('change',e=>{if(e.target.id==='media-filter'){mediaFilter=e.target.value;renderArchive();}});
   dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
   dialog.addEventListener('close',()=>{content.querySelector('video')?.pause();content.innerHTML='';selectedWork=null;document.body.style.overflow='';if(lastTrigger?.isConnected)lastTrigger.focus();});
   dialog.addEventListener('keydown',e=>{if(selectedWork?.type==='images'&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();changeImage(e.key==='ArrowLeft'?-1:1);}});
